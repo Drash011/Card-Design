@@ -6,7 +6,7 @@ const ITEMS = [{
         material: "Oiled oak, bouclé",
         size: "74 × 78 × 71 cm",
         note: "A low-slung solid oak frame softened by a tailored linen sling.",
-        photo: "../images/image-1.png",
+        photo: "images/image-1.png",
         colors: ["#D8D5C9", "#B8A58D", "#777A70"],
     },
     {
@@ -17,7 +17,7 @@ const ITEMS = [{
         material: "Molded beech, felt",
         size: "68 × 72 × 74 cm",
         note: "A sculptural plywood shell shaped in one continuous, quiet curve.",
-        photo: "../images/image-2.png",
+        photo: "images/image-2.png",
         colors: ["#E4DED2", "#AFA89A", "#5C625B"],
     },
     {
