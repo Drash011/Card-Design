@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=270&color=0:101B13,35:263D2A,70:52694C,100:849477&text=FORMA&fontColor=E8E7D9&fontSize=100&fontAlignY=38&desc=THE%20ART%20OF%20LIVING&descAlignY=62&descSize=20&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:101B13,35:263D2A,70:52694C,100:849477&text=Farniture&fontColor=E8E7D9&fontSize=70&fontAlignY=28&desc=THE%20ART%20OF%20LIVING&descAlignY=52&descSize=20&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=26&duration=2500&pause=900&color=849477&center=true&vCenter=true&width=750&height=60&lines=Less+noise.+More+form.;Designed+for+modern+living.;Where+comfort+meets+craftsmanship.;Discover+the+art+of+furniture.;Experience+the+beauty+of+minimalism." />
 
@@ -277,9 +277,13 @@ Open `index.html` in your browser or use the **Live Server** extension in VS Cod
 
 <div align="center">
 
-<a href="YOUR_LIVE_WEBSITE_URL" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Visit_Website-263D2A?style=for-the-badge&labelColor=101B13" />
+<a href="https://drash011.github.io/Card-Design/" target="_blank">
+  <img src="https://img.shields.io/badge/✦_EXPLORE_FORMA-LIVE_DEMO-263D2A?style=for-the-badge&labelColor=101B13&logo=googlechrome&logoColor=E8E7D9" alt="Explore FORMA Live Demo"/>
 </a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=17&duration=3000&pause=1200&color=849477&center=true&vCenter=true&width=500&lines=Experience+the+art+of+modern+living.;Discover+FORMA+in+motion.;Less+noise.+More+form." alt="FORMA animated tagline"/>
 
 </div>
 
