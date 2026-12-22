@@ -6,7 +6,7 @@ const ITEMS = [{
         material: "Oiled oak, bouclé",
         size: "74 × 78 × 71 cm",
         note: "A low-slung solid oak frame softened by a tailored linen sling.",
-        photo: "images/image-1.png",
+        photo: "./images/image-1.png",
         colors: ["#D8D5C9", "#B8A58D", "#777A70"],
     },
     {
@@ -17,7 +17,7 @@ const ITEMS = [{
         material: "Molded beech, felt",
         size: "68 × 72 × 74 cm",
         note: "A sculptural plywood shell shaped in one continuous, quiet curve.",
-        photo: "images/image-2.png",
+        photo: "./images/image-2.png",
         colors: ["#E4DED2", "#AFA89A", "#5C625B"],
     },
     {
@@ -28,7 +28,7 @@ const ITEMS = [{
         material: "Leather, turned ash",
         size: "192 × 82 × 41 cm",
         note: "Generous proportions meet a restrained, architectural silhouette.",
-        photo: "images/image-3.png",
+        photo: "./images/image-3.png",
         colors: ["#C8B9A6", "#82776B", "#3E4540"],
     },
     {
@@ -39,7 +39,7 @@ const ITEMS = [{
         material: "Honed travertine",
         size: "Ø 44 × 48 cm",
         note: "A monolithic form with naturally varied mineral texture.",
-        photo: "images/image-4.png",
+        photo: "./images/image-4.png",
         colors: ["#E5D9C6", "#B8A58B", "#777064"],
     },
     {
@@ -50,7 +50,7 @@ const ITEMS = [{
         material: "Walnut, woven cane",
         size: "52 × 56 × 79 cm",
         note: "A refined balance of warm timber and delicate woven texture.",
-        photo: "images/image-5.png",
+        photo: "./images/image-5.png",
         colors: ["#B58F6B", "#D8CBB7", "#55564C"],
     },
     {
@@ -61,7 +61,7 @@ const ITEMS = [{
         material: "Brushed brass, opal glass",
         size: "Ø 32 × 148 cm",
         note: "A soft ambient glow held within a slender sculptural frame.",
-        photo: "images/image-6.png",
+        photo: "./images/image-6.png",
         colors: ["#C5A978", "#D7D0C2", "#5E5A50"],
     },
     {
@@ -72,7 +72,7 @@ const ITEMS = [{
         material: "Bouclé, smoked oak",
         size: "76 × 70 × 72 cm",
         note: "Soft volume and a grounded frame create an inviting retreat.",
-        photo: "images/image-7.png",
+        photo: "./images/image-7.png",
         colors: ["#D5CFC2", "#9D927F", "#494B45"],
     },
     {
@@ -83,7 +83,7 @@ const ITEMS = [{
         material: "Dark oak, brushed steel",
         size: "140 × 38 × 76 cm",
         note: "A precise, understated line designed to anchor an entrance.",
-        photo: "images/image-8.png",
+        photo: "./images/image-8.png",
         colors: ["#4A4035", "#9B8C78", "#B9B5AA"],
     },
 ];
@@ -138,13 +138,14 @@ const cards = ITEMS.map((item, i) => {
 
       <div class="media">
 
-        <img
-          src="${item.photo}"
-          alt="${item.title}"
-          draggable="false"
-        >
-
-      </div>
+    <img
+        src="${item.photo}"
+        alt="${item.title}"
+        draggable="false"
+        loading="eager"
+        onerror="console.error('Image failed to load:', this.src)"
+    >
+        </div>
 
 
       <div class="specs">
