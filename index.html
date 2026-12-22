@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11110f" />
+
+    <title>Farniture Card Design</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <main class="app">
+        <header class="topbar">
+            <a class="wordmark" href="#" aria-label="Forma home">
+          F<span>O</span>RMA<span class="wordmark-dot">.</span>
+        </a>
+
+            <div class="topbar-center">THE ART OF LIVING WITH LESS</div>
+
+            <div class="topbar-right">
+                <span class="status-dot"></span> OBJECTS / 2025
+            </div>
+        </header>
+
+
+        <section class="showcase" aria-label="Interactive furniture collection">
+            <div class="deck-wrap">
+                <div class="deck-glow"></div>
+
+                <div class="deck" id="deck" aria-label="Furniture card deck"></div>
+            </div>
+
+            <div class="side-note side-note-left">
+                <span>01</span>
+                <i></i> THE COLLECTION
+            </div>
+
+            <div class="side-note side-note-right">
+                DRAG TO DISCOVER
+                <span>↗</span>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="controls">
+                <div class="pill" id="pill" role="tablist" aria-label="Card view">
+                    <div class="indicator" id="indicator"></div>
+
+                    <button class="tab" role="tab" data-mode="home" aria-selected="true">
+              Object
+            </button>
+
+                    <button class="tab" role="tab" data-mode="text" aria-selected="false">
+              Details
+            </button>
+                </div>
+
+                <div class="nav">
+                    <button class="nav-btn" id="prev" aria-label="Previous card">
+              ←
+            </button>
+
+                    <span class="meta" id="counter"> 01 / 08 </span>
+
+                    <button class="nav-btn" id="next" aria-label="Next card">→</button>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>FORM FOLLOWS FEELING</span>
+
+                <span> CURATED WITH INTENTION · EST. MMXXV </span>
+            </div>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
